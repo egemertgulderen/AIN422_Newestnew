@@ -1,0 +1,14 @@
+# Core numerical + ML stack
+numpy>=1.24.0
+
+# Physics simulation
+pymunk>=6.6.0
+
+# Plotting / visualization
+matplotlib>=3.8.0
+
+# Configs / experiment definitions
+PyYAML>=6.0.0
+
+# Progress bars for data generation / training loops
+tqdm>=4.66.0
